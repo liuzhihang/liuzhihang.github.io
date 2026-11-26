@@ -100,13 +100,13 @@
   <loc>https://liuzhihang.com/tags/Agent/</loc>
 </url>
 <url>
+  <loc>https://liuzhihang.com/tags/SDD/</loc>
+</url>
+<url>
   <loc>https://liuzhihang.com/tags/AI%20%E7%BC%96%E7%A8%8B/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/%E8%BD%AF%E4%BB%B6%E4%BA%A4%E4%BB%98/</loc>
-</url>
-<url>
-  <loc>https://liuzhihang.com/tags/SDD/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/OpenSpec/</loc>
@@ -403,6 +403,10 @@
 <url>
   <loc>https://liuzhihang.com/posts/loop-engineering/</loc>
   <lastmod>2026-06-22T23:28:00+08:00</lastmod>
+</url>
+<url>
+  <loc>https://liuzhihang.com/posts/ai-native-sdlc-delivery/</loc>
+  <lastmod>2026-11-26T21:14:29+08:00</lastmod>
 </url>
 <url>
   <loc>https://liuzhihang.com/posts/ai-coding-incident-checks/</loc>

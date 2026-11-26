@@ -21,6 +21,13 @@
   <description>从 Prompt、Context、Harness 到 Loop，解释 AI 如何在可控、可验证、可追踪、可接管的工程系统中持续推进真实研发任务。</description>
 </item>
 <item>
+  <title>从 AI 写代码到 AI 交付：Anthropic 的研发手册</title>
+  <link>https://liuzhihang.com/posts/ai-native-sdlc-delivery/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/ai-native-sdlc-delivery/</guid>
+  <pubDate>Thu, 26 Nov 2026 13:14:29 GMT</pubDate>
+  <description>Agent 写代码快了，一条需求为什么还要等？沿着一条新需求，看六个阶段怎样交接、谁来放行，以及怎样判断从需求确认到上线究竟快了多少。</description>
+</item>
+<item>
   <title>出了事故，就该禁止 AI 写代码吗？</title>
   <link>https://liuzhihang.com/posts/ai-coding-incident-checks/</link>
   <guid isPermaLink="true">https://liuzhihang.com/posts/ai-coding-incident-checks/</guid>
