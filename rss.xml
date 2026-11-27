@@ -21,6 +21,13 @@
   <description>从 Prompt、Context、Harness 到 Loop，解释 AI 如何在可控、可验证、可追踪、可接管的工程系统中持续推进真实研发任务。</description>
 </item>
 <item>
+  <title>OpenSpec 2.2 新增统一入口</title>
+  <link>https://liuzhihang.com/posts/openspec-v2-2-0/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/openspec-v2-2-0/</guid>
+  <pubDate>Fri, 27 Nov 2026 06:29:50 GMT</pubDate>
+  <description>OpenSpec v2.2.0 新增 /openspec 统一入口，并说明 Skill 参考资料结构与已有项目的更新方式。</description>
+</item>
+<item>
   <title>从 AI 写代码到 AI 交付：Anthropic 的研发手册</title>
   <link>https://liuzhihang.com/posts/ai-native-sdlc-delivery/</link>
   <guid isPermaLink="true">https://liuzhihang.com/posts/ai-native-sdlc-delivery/</guid>
