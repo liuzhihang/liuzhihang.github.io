@@ -21,6 +21,13 @@
   <description>从 Prompt、Context、Harness 到 Loop，解释 AI 如何在可控、可验证、可追踪、可接管的工程系统中持续推进真实研发任务。</description>
 </item>
 <item>
+  <title>用 DeepMind 工程师的思路配 Antigravity</title>
+  <link>https://liuzhihang.com/posts/antigravity-config-guide/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/antigravity-config-guide/</guid>
+  <pubDate>Mon, 30 Nov 2026 07:47:18 GMT</pubDate>
+  <description>通过九张贴图（含 Codila 原图），了解 Antigravity 的全局规则、模型选择、深度调研、代码审查和前端设计。</description>
+</item>
+<item>
   <title>OpenSpec 2.2 新增统一入口</title>
   <link>https://liuzhihang.com/posts/openspec-v2-2-0/</link>
   <guid isPermaLink="true">https://liuzhihang.com/posts/openspec-v2-2-0/</guid>
