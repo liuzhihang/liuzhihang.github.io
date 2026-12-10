@@ -7,20 +7,6 @@
   <language>zh-CN</language>
   <atom:link href="https://liuzhihang.com/rss.xml" rel="self" type="application/rss+xml" />
   <item>
-  <title>五张图看懂 Loop Engineering</title>
-  <link>https://liuzhihang.com/posts/loop-engineering-visual-guide/</link>
-  <guid isPermaLink="true">https://liuzhihang.com/posts/loop-engineering-visual-guide/</guid>
-  <pubDate>Mon, 20 Jul 2026 02:00:00 GMT</pubDate>
-  <description>用五张图梳理从 Prompt 到 Loop 的演进、Loop 的 5+1 基础件，以及研发场景中的 Agent 闭环。</description>
-</item>
-<item>
-  <title>什么是 Loop Engineering？AI Coding 正在从 Prompt 走向 Loop</title>
-  <link>https://liuzhihang.com/posts/loop-engineering/</link>
-  <guid isPermaLink="true">https://liuzhihang.com/posts/loop-engineering/</guid>
-  <pubDate>Mon, 22 Jun 2026 15:28:00 GMT</pubDate>
-  <description>从 Prompt、Context、Harness 到 Loop，解释 AI 如何在可控、可验证、可追踪、可接管的工程系统中持续推进真实研发任务。</description>
-</item>
-<item>
   <title>用 DeepMind 工程师的思路配 Antigravity</title>
   <link>https://liuzhihang.com/posts/antigravity-config-guide/</link>
   <guid isPermaLink="true">https://liuzhihang.com/posts/antigravity-config-guide/</guid>
@@ -187,6 +173,13 @@
   <guid isPermaLink="true">https://liuzhihang.com/posts/eli5-visual-explainer/</guid>
   <pubDate>Sat, 22 Aug 2026 16:03:47 GMT</pubDate>
   <description>ELI5 是 “explain like I’m 5” 的缩写，意思是“像对 5 岁小孩解释那样说明白”。</description>
+</item>
+<item>
+  <title>五张图看懂 Loop Engineering</title>
+  <link>https://liuzhihang.com/posts/loop-engineering-visual-guide/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/loop-engineering-visual-guide/</guid>
+  <pubDate>Mon, 20 Jul 2026 02:00:00 GMT</pubDate>
+  <description>用五张图梳理从 Prompt 到 Loop 的演进、Loop 的 5+1 基础件，以及研发场景中的 Agent 闭环。</description>
 </item>
 <item>
   <title>为什么要写测试用例</title>
@@ -390,6 +383,13 @@
   <guid isPermaLink="true">https://liuzhihang.com/posts/spring-spring/</guid>
   <pubDate>Mon, 13 Jul 2026 17:20:07 GMT</pubDate>
   <description>前言 相信小伙伴一定用过 @Transactional 注解，那 @Transactional 背后的秘密又知道多少呢？ Spring 是如何开启事务的？又是如何进行提交事务和关闭事务的呢？ 画图猜测 在开始 debug 阅读源码之前，小伙伴们应该已经知道 MySQL 是如何开启事务的(https://mp.weixin.qq.com/s/UgNvOl0RF9v7w7dOLMnglw)。 因此可以得出猜测： 那下面跟着源码一起读一读，S</description>
+</item>
+<item>
+  <title>什么是 Loop Engineering？AI Coding 正在从 Prompt 走向 Loop</title>
+  <link>https://liuzhihang.com/posts/loop-engineering/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/loop-engineering/</guid>
+  <pubDate>Mon, 22 Jun 2026 15:28:00 GMT</pubDate>
+  <description>从 Prompt、Context、Harness 到 Loop，解释 AI 如何在可控、可验证、可追踪、可接管的工程系统中持续推进真实研发任务。</description>
 </item>
 <item>
   <title>我用 AI 写了一个能自动生成文章摘要的 Hexo 插件</title>

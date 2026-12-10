@@ -100,15 +100,6 @@
   <loc>https://liuzhihang.com/galleries/2/</loc>
 </url>
 <url>
-  <loc>https://liuzhihang.com/tags/AI%20Coding/</loc>
-</url>
-<url>
-  <loc>https://liuzhihang.com/tags/Loop%20Engineering/</loc>
-</url>
-<url>
-  <loc>https://liuzhihang.com/tags/Agent/</loc>
-</url>
-<url>
   <loc>https://liuzhihang.com/tags/Antigravity/</loc>
 </url>
 <url>
@@ -125,6 +116,9 @@
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/%E7%A0%94%E5%8F%91%E5%8D%8F%E4%BD%9C/</loc>
+</url>
+<url>
+  <loc>https://liuzhihang.com/tags/AI%20Coding/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/AI%20%E7%BC%96%E7%A8%8B/</loc>
@@ -152,6 +146,9 @@
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/DeepSeek/</loc>
+</url>
+<url>
+  <loc>https://liuzhihang.com/tags/Agent/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/%E6%8F%92%E4%BB%B6/</loc>
@@ -224,6 +221,9 @@
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/AIFluency/</loc>
+</url>
+<url>
+  <loc>https://liuzhihang.com/tags/Loop%20Engineering/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/Legacy/</loc>
@@ -415,14 +415,6 @@
   <loc>https://liuzhihang.com/tags/xml/</loc>
 </url>
 <url>
-  <loc>https://liuzhihang.com/posts/loop-engineering-visual-guide/</loc>
-  <lastmod>2026-07-20T10:00:00+08:00</lastmod>
-</url>
-<url>
-  <loc>https://liuzhihang.com/posts/loop-engineering/</loc>
-  <lastmod>2026-06-22T23:28:00+08:00</lastmod>
-</url>
-<url>
   <loc>https://liuzhihang.com/posts/antigravity-config-guide/</loc>
   <lastmod>2026-11-30T15:47:18+08:00</lastmod>
 </url>
@@ -517,6 +509,10 @@
 <url>
   <loc>https://liuzhihang.com/posts/eli5-visual-explainer/</loc>
   <lastmod>2026-08-23T00:03:47+08:00</lastmod>
+</url>
+<url>
+  <loc>https://liuzhihang.com/posts/loop-engineering-visual-guide/</loc>
+  <lastmod>2026-07-20T10:00:00+08:00</lastmod>
 </url>
 <url>
   <loc>https://liuzhihang.com/posts/1/</loc>
@@ -633,6 +629,10 @@
 <url>
   <loc>https://liuzhihang.com/posts/spring-spring/</loc>
   <lastmod>2026-07-14T01:20:07+08:00</lastmod>
+</url>
+<url>
+  <loc>https://liuzhihang.com/posts/loop-engineering/</loc>
+  <lastmod>2026-06-22T23:28:00+08:00</lastmod>
 </url>
 <url>
   <loc>https://liuzhihang.com/posts/hexo-generator-ai-summary/</loc>
