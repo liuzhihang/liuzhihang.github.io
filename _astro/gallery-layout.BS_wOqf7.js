@@ -1,0 +1,1 @@
+function e(e,t){let n=Math.min(1085,e-48),r=Math.min(852,t-48),i=Math.min(n-440,(r-24)*3/4+24);return{width:Math.round(i+440),height:Math.round(r)}}function t(e,t){let n=new URL(e);return n.search=``,n.hash=``,n.searchParams.set(`image`,String(t)),n.href}export{e as n,t};

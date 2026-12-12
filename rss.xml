@@ -7,6 +7,101 @@
   <language>zh-CN</language>
   <atom:link href="https://liuzhihang.com/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+  <title>GPT-6.3 Astra 发布，先更新你的 AGENTS.md</title>
+  <link>https://liuzhihang.com/posts/gpt-6-3-astra-agents-md/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/gpt-6-3-astra-agents-md/</guid>
+  <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+  <description>针对 GPT-6.3 Astra 参考现有实现的能力，检查 AGENTS.md 里哪些约定应该保留、更新或删除。</description>
+</item>
+<item>
+  <title>什么时候用 GPT-6.3 Astra 的持续模式？</title>
+  <link>https://liuzhihang.com/posts/gpt-6-3-astra-persistent-mode/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/gpt-6-3-astra-persistent-mode/</guid>
+  <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+  <description>以项目迁移和等待反馈等任务为例，说明持续模式的入口、适用场景、模式选择和用量取舍。</description>
+</item>
+<item>
+  <title>GPT-6.3 Astra 来了，额度涨到3倍</title>
+  <link>https://liuzhihang.com/posts/gpt-6-3-astra-update/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/gpt-6-3-astra-update/</guid>
+  <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+  <description>从套餐用量、网页设计、交互演示和 Codex 持续模式，看 GPT-6.3 Astra 的变化。</description>
+</item>
+<item>
+  <title>确定性规则，别交给 Agent</title>
+  <link>https://liuzhihang.com/videos/lauren-deterministic-rules/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/videos/lauren-deterministic-rules/</guid>
+  <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+  <description>同一条规则，要提醒 Agent 多少次？这条视频按 lauren（@poteto）的原帖梳理七类做法，从类型、测试和 CI 讲到反馈与人工判断。看完可以挑一条老在提醒的项目规则，试试能不能交给代码或检查来执行。</description>
+</item>
+<item>
+  <title>哪些 Harness 设计可能拖累 Agent？</title>
+  <link>https://liuzhihang.com/posts/anthropic-agent-harnesses/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/anthropic-agent-harnesses/</guid>
+  <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
+  <description>从 Anthropic 的客服实验出发，追踪一层复核带来的成本，逐项验证哪些 Harness 设计仍然有用。</description>
+</item>
+<item>
+  <title>ChatGPT Dots 可以有自己的邮箱了！</title>
+  <link>https://liuzhihang.com/posts/dotmail/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/dotmail/</guid>
+  <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+  <description>从给 Dot 发任务、转发邮件到抄送协作，介绍独立邮箱 Dotmail 的用法和开放范围。</description>
+</item>
+<item>
+  <title>土豆姐：确定性规则不要交给 Agent</title>
+  <link>https://liuzhihang.com/posts/lauren-deterministic-rules/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/lauren-deterministic-rules/</guid>
+  <pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate>
+  <description>把可以确定判断的项目规则放进类型、静态检查、测试和 CI，给需要人来判断的部分留下空间。</description>
+</item>
+<item>
+  <title>我在用 ChatGPT Dots 做哪些事情？</title>
+  <link>https://liuzhihang.com/posts/chatgpt-dots-in-use/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/chatgpt-dots-in-use/</guid>
+  <pubDate>Sun, 06 Dec 2026 16:00:00 GMT</pubDate>
+  <description>我用 Mino 处理日常问题、远程交给 Codex 开发、跟进代码审查和定时提醒，也让它协助发帖和做图。</description>
+</item>
+<item>
+  <title>跟着土豆姐，优化自己项目的提示词</title>
+  <link>https://liuzhihang.com/posts/poteto-repo-instructions/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/poteto-repo-instructions/</guid>
+  <pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+  <description>在真实项目里试用 Lauren 的仓库指令审计提示词，比较规则、程序检查和按需加载各自适合处理的问题。</description>
+</item>
+<item>
+  <title>我在用 ChatGPT Dots 做哪些事情？</title>
+  <link>https://liuzhihang.com/videos/chatgpt-dots-in-use/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/videos/chatgpt-dots-in-use/</guid>
+  <pubDate>Fri, 04 Dec 2026 16:00:00 GMT</pubDate>
+  <description>人在外面，我在手机上跟 Mino 聊好想法，就能让家里的 Mac 接着跑 Codex。代码推上去，它还能帮我盯审查和 CI。
+
+Mino 是我给自己的 Dot 起的名字。平时我也找它读长帖、写几行代码、做配图，或者让它在项目发新版时提醒我。想发推就把想法丢给它，措辞我看过，点头再发。
+
+大家用上 Dots 了吗？平时都拿它来做些什么呢？</description>
+</item>
+<item>
+  <title>Claude Code 团队如何做 Code Review？</title>
+  <link>https://liuzhihang.com/posts/claude-code-team-code-review/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/claude-code-team-code-review/</guid>
+  <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+  <description>从提交前验证到上线回看，梳理 Claude Code 团队怎样安排自动检查、审查轮次和人工审批。</description>
+</item>
+<item>
+  <title>真假小豆，一个要码，一个要钱！</title>
+  <link>https://liuzhihang.com/posts/xiaodou-app-store/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/xiaodou-app-store/</guid>
+  <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
+  <description>对照美区 App Store 的开发者、邀请码与订阅项目，辨认两款同名应用。</description>
+</item>
+<item>
+  <title>把这张图拖进 Antigravity 就能自动配好，但它到底会改哪些文件？</title>
+  <link>https://liuzhihang.com/videos/antigravity-config-guide/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/videos/antigravity-config-guide/</guid>
+  <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+  <description>2 分多钟逐块拆解：全局 GEMINI.md 规则、Gemini 4 模型与思考档位、深度调研和前端设计两个 Skill，以及 PR 外部数据边界。</description>
+</item>
+<item>
   <title>用 DeepMind 工程师的思路配 Antigravity</title>
   <link>https://liuzhihang.com/posts/antigravity-config-guide/</link>
   <guid isPermaLink="true">https://liuzhihang.com/posts/antigravity-config-guide/</guid>
@@ -26,6 +121,13 @@
   <guid isPermaLink="true">https://liuzhihang.com/posts/ai-native-sdlc-delivery/</guid>
   <pubDate>Thu, 26 Nov 2026 13:14:29 GMT</pubDate>
   <description>Agent 写代码快了，一条需求为什么还要等？沿着一条新需求，看六个阶段怎样交接、谁来放行，以及怎样判断从需求确认到上线究竟快了多少。</description>
+</item>
+<item>
+  <title>SDD 研发框架：我更推荐 OpenSpec</title>
+  <link>https://liuzhihang.com/posts/sdd-framework-why-openspec-photos/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/sdd-framework-why-openspec-photos/</guid>
+  <pubDate>Mon, 23 Nov 2026 16:00:00 GMT</pubDate>
+  <description>用两张动图和四张图解走完 OpenSpec 的提案、实现、验收与归档，看看下一次改动从哪里开始。</description>
 </item>
 <item>
   <title>出了事故，就该禁止 AI 写代码吗？</title>
@@ -63,6 +165,13 @@
   <description>在 Codex 中怎样选 Sol 或 Astra、设定推理强度，并给任务写出可检查的完成标准。</description>
 </item>
 <item>
+  <title>OpenSpec 2.0 更新：Skill 路径统一了</title>
+  <link>https://liuzhihang.com/posts/openspec-2-skill-paths/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/openspec-2-skill-paths/</guid>
+  <pubDate>Tue, 17 Nov 2026 16:00:00 GMT</pubDate>
+  <description>梳理 OpenSpec 2.0 统一 Skills 路径后的目录、链接和调用方式，附升级前的核对提示词。</description>
+</item>
+<item>
   <title>Your Harness. You Define It.</title>
   <link>https://liuzhihang.com/posts/deepseek-creator-two-plugins/</link>
   <guid isPermaLink="true">https://liuzhihang.com/posts/deepseek-creator-two-plugins/</guid>
@@ -89,6 +198,20 @@
   <guid isPermaLink="true">https://liuzhihang.com/posts/karpathy-agent-understanding-photos/</guid>
   <pubDate>Sat, 03 Oct 2026 09:33:59 GMT</pubDate>
   <description>七张白底手绘图说明 Writing、Diagram、HTML、Video，以及人的理解、核验与指令审查。</description>
+</item>
+<item>
+  <title>Claude Code 终于支持 AGENTS.md 了</title>
+  <link>https://liuzhihang.com/posts/claude-code-agents-md/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/claude-code-agents-md/</guid>
+  <pubDate>Thu, 24 Sep 2026 16:00:00 GMT</pubDate>
+  <description>说明 Claude Code 2.1.277 读取 AGENTS.md 的默认条件，以及如何按项目选择读取方式。</description>
+</item>
+<item>
+  <title>DeepSeek Harness 桌面端可以下载了</title>
+  <link>https://liuzhihang.com/posts/deepseek-harness-desktop/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/deepseek-harness-desktop/</guid>
+  <pubDate>Thu, 24 Sep 2026 16:00:00 GMT</pubDate>
+  <description>介绍 DeepSeek Harness 桌面端的 Windows 和 Mac 安装包、使用入口与环境要求。</description>
 </item>
 <item>
   <title>OpenAI亲自教你优化Skill与AGENTS.md</title>
@@ -173,6 +296,62 @@
   <guid isPermaLink="true">https://liuzhihang.com/posts/eli5-visual-explainer/</guid>
   <pubDate>Sat, 22 Aug 2026 16:03:47 GMT</pubDate>
   <description>ELI5 是 “explain like I’m 5” 的缩写，意思是“像对 5 岁小孩解释那样说明白”。</description>
+</item>
+<item>
+  <title>Agent 研发的四种核心组织方式</title>
+  <link>https://liuzhihang.com/posts/agent-organization-patterns/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/agent-organization-patterns/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>用上下文、通信方式和状态归属，比较单 Agent、主从协作、流程编排和 Agent Team。</description>
+</item>
+<item>
+  <title>Claude 5 新规则：为何删掉超80%系统提示词</title>
+  <link>https://liuzhihang.com/posts/claude-5-context-engineering-rules/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/claude-5-context-engineering-rules/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>从 Claude Code 精简系统提示词说起，梳理上下文的加载时机、职责分配、记忆和诊断。</description>
+</item>
+<item>
+  <title>Claude 5 项目目录设计指南</title>
+  <link>https://liuzhihang.com/posts/claude-5-project-structure-guide/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/claude-5-project-structure-guide/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>用目录树说明 .claude/、CLAUDE.md、Rules 和 Skills 的分工，以及如何保留现有源码和测试结构。</description>
+</item>
+<item>
+  <title>OpenAI 开源了 Codex 核心 Harness</title>
+  <link>https://liuzhihang.com/posts/codex-harness-open-source/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/codex-harness-open-source/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>从官方公告、Agent Loop 和仓库路径看 Codex 开源了哪些执行能力。</description>
+</item>
+<item>
+  <title>DeepSeek 多模态上线，官方称接近 Opus 4.8</title>
+  <link>https://liuzhihang.com/posts/deepseek-v4-flash-vision-exp/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/deepseek-v4-flash-vision-exp/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>整理 DeepSeek 多模态实验模型的图文输入方式、调用格式和计费规则。</description>
+</item>
+<item>
+  <title>GPT-5.6 Sol 限时降价超20%</title>
+  <link>https://liuzhihang.com/posts/gpt-5-6-sol-api-price-cut/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/gpt-5-6-sol-api-price-cut/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>分清 GPT-5.6 Sol 限时优惠涉及的 API、积分和订阅用量，并讨论降价能否持续。</description>
+</item>
+<item>
+  <title>Prompt到Graph，区别在哪？</title>
+  <link>https://liuzhihang.com/posts/prompt-to-graph/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/prompt-to-graph/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>用一次输入、一次执行、一轮迭代和多步流程，解释 Prompt、Context、Harness、Loop 与 Graph 各自处理的问题。</description>
+</item>
+<item>
+  <title>别再维护两份 AI 编码配置</title>
+  <link>https://liuzhihang.com/posts/shared-ai-coding-config/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/shared-ai-coding-config/</guid>
+  <pubDate>Sat, 22 Aug 2026 16:00:00 GMT</pubDate>
+  <description>让 Claude Code 与 Codex 共用项目规则和 Skills，独立维护各工具的入口与 Agent 配置。</description>
 </item>
 <item>
   <title>五张图看懂 Loop Engineering</title>
@@ -1461,6 +1640,20 @@
   <guid isPermaLink="true">https://liuzhihang.com/posts/xml-parsing-jaxbutil/</guid>
   <pubDate>Sun, 17 Dec 2017 20:12:20 GMT</pubDate>
   <description>主要介绍使用jaxb对xml进行解析, 互转. 相关使用笔记流程.</description>
+</item>
+<item>
+  <title>写代码交给 Agent 快了一大截，为什么一条需求上线还是要等？</title>
+  <link>https://liuzhihang.com/videos/ai-native-sdlc-delivery/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/videos/ai-native-sdlc-delivery/</guid>
+  
+  <description>拆解 Anthropic《AI 原生研发手册》的落地路径：写代码提速只压缩了 Build，瓶颈转向需求对齐、PR 排队和上线审批，并按 Plan → Design → Build → Test → Deploy → Maintain 展开实践步骤。</description>
+</item>
+<item>
+  <title>Claude Opus 5 提示词升级要点</title>
+  <link>https://liuzhihang.com/videos/claude-opus-5-prompting-rules/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/videos/claude-opus-5-prompting-rules/</guid>
+  
+  <description>梳理 Claude Opus 5 提示词的五个调整：删除重复自检、保留真实验证、Review 先发现再过滤、写清任务边界，以及合理使用 Subagent 与 Effort。</description>
 </item>
 </channel>
 </rss>
