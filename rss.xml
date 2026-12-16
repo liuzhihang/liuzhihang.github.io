@@ -7,6 +7,13 @@
   <language>zh-CN</language>
   <atom:link href="https://liuzhihang.com/rss.xml" rel="self" type="application/rss+xml" />
   <item>
+  <title>Codex 史诗级更新，支持自定义模型供应商了</title>
+  <link>https://liuzhihang.com/posts/codex-provider-switch/</link>
+  <guid isPermaLink="true">https://liuzhihang.com/posts/codex-provider-switch/</guid>
+  <pubDate>Wed, 16 Dec 2026 15:15:00 GMT</pubDate>
+  <description>在 ChatGPT 桌面端为 Codex 切换模型供应商。用 DeepSeek 连接测试被拒的例子，说明为什么还要配置模型目录和默认模型。</description>
+</item>
+<item>
   <title>GPT-6.3 Astra 发布，先更新你的 AGENTS.md</title>
   <link>https://liuzhihang.com/posts/gpt-6-3-astra-agents-md/</link>
   <guid isPermaLink="true">https://liuzhihang.com/posts/gpt-6-3-astra-agents-md/</guid>

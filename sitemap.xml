@@ -115,22 +115,28 @@
   <loc>https://liuzhihang.com/galleries/4/</loc>
 </url>
 <url>
+  <loc>https://liuzhihang.com/galleries/5/</loc>
+</url>
+<url>
+  <loc>https://liuzhihang.com/tags/Codex/</loc>
+</url>
+<url>
+  <loc>https://liuzhihang.com/tags/ChatGPT/</loc>
+</url>
+<url>
+  <loc>https://liuzhihang.com/tags/DeepSeek/</loc>
+</url>
+<url>
   <loc>https://liuzhihang.com/tags/GPT-6.3/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/AGENTS.md/</loc>
 </url>
 <url>
-  <loc>https://liuzhihang.com/tags/Codex/</loc>
-</url>
-<url>
   <loc>https://liuzhihang.com/tags/Agent/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/OpenAI/</loc>
-</url>
-<url>
-  <loc>https://liuzhihang.com/tags/ChatGPT/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/Harness/</loc>
@@ -182,9 +188,6 @@
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/API/</loc>
-</url>
-<url>
-  <loc>https://liuzhihang.com/tags/DeepSeek/</loc>
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/%E6%8F%92%E4%BB%B6/</loc>
@@ -416,6 +419,10 @@
 </url>
 <url>
   <loc>https://liuzhihang.com/tags/xml/</loc>
+</url>
+<url>
+  <loc>https://liuzhihang.com/posts/codex-provider-switch/</loc>
+  <lastmod>2026-12-16T23:15:00+08:00</lastmod>
 </url>
 <url>
   <loc>https://liuzhihang.com/posts/gpt-6-3-astra-agents-md/</loc>
